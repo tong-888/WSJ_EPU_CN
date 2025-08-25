@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "start": "2005-01-01",
+    "end": "2014-12-31"
+  },
+  "lexicon_sizes": {
+    "E": 25,
+    "P": 32,
+    "U": 22
+  },
+  "paths": {
+    "news_tokens": "data/news_tokens.csv",
+    "out_daily_epu": "results/epu_cn\\daily_epu_cn.csv"
+  },
+  "notes": "EPU uses EB-smoothed share_eb with winsor, scaled to 2005–2014 mean=100."
+}
